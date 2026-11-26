@@ -1,8 +1,6 @@
-import ChatApp from "./components/ChatApp";
-import { config } from "../lib/config";
+import ChatApp from "../frontend/components/ChatApp";
+import { config } from "../backend/lib/config";
 
-export const dynamic = "force-dynamic";
-
-export default function Home() {
-  return <ChatApp modelName={config.ollamaModel} />;
+export default function Page() {
+	return <ChatApp modelName={config.ollamaModel} />;
 }

@@ -50,16 +50,17 @@ Chats live in `data/chat.db` (git-ignored). If a legacy `chats.json` exists in t
 ## Project layout
 
 ```
-app/
-  api/chat/      streaming chat endpoint (talks to Ollama)
-  api/chats/     list / create / delete conversations
-  components/    UI components
-  hooks/         useChatSession (client state + streaming)
-lib/
-  config.ts      env-based settings
-  db.ts          SQLite connection, schema, legacy import
-  chat-store.ts  queries
-  extract-pdf.ts PDF text extraction
+app/              Next.js App Router shell and API route wrappers
+  api/chat/       streaming chat endpoint (talks to Ollama)
+  api/chats/      list / create / delete conversations
+frontend/         browser UI, state, and presentation
+  components/     React components
+  hooks/          client state and streaming logic
+  types.ts        shared frontend types
+  theme.ts        MUI theme
+backend/          server-side implementation
+  routes/         chat and conversation handlers
+  lib/            configuration, SQLite store, and PDF extraction
 ```
 
 ## Scripts

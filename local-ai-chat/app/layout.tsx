@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { globalStyles } from "./global-styles";
+import { globalStyles } from "../frontend/global-styles";
 
 export const metadata: Metadata = {
   title: "Local AI Chat",
